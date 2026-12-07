@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Portfolio</title>
+  <style>
+    body { margin: 0; font-family: Arial, sans-serif; color: #222; line-height: 1.6; }
+    header { background: #4f46e5; color: #fff; text-align: center; padding: 30px 10px 10px; }
+    nav a { color: #fff; margin: 0 12px; text-decoration: none; font-weight: bold; }
+    section { max-width: 900px; margin: 0 auto; padding: 30px 20px; }
+    .cards { display: flex; gap: 16px; flex-wrap: wrap; }
+    .card { flex: 1 1 240px; border: 1px solid #ddd; border-radius: 8px; padding: 12px; }
+    .card img { width: 100%; border-radius: 6px; }
+    form label, form input, form textarea { display: block; width: 100%; box-sizing: border-box; margin-top: 8px; }
+    button { margin-top: 12px; padding: 8px 18px; background: #4f46e5; color: #fff; border: 0; }
+    footer { background: #222; color: #fff; text-align: center; padding: 14px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Saravanan P</h1>
+    <p>Aspiring Web Developer</p>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+  <main>
+    <section id="about">
+      <h2>About Me</h2>
+      <img src="images/profile.svg" alt="Profile avatar of Saravanan P" width="110">
+      <p>Hello! I am a student from Salem, Tamil Nadu learning web
+         development. I enjoy building simple, clean and accessible websites.</p>
+    </section>
+    <section id="skills">
+      <h2>Skills</h2>
+      <ul>
+        <li>HTML5</li>
+        <li>CSS3</li>
+        <li>Basic JavaScript</li>
+        <li>Git and GitHub</li>
+      </ul>
+    </section>
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="cards">
+        <article class="card">
+          <img src="images/project1.svg" alt="Recipe website project preview">
+          <h3>Recipe Website</h3>
+          <p>A multi-page site sharing easy recipes.</p>
+        </article>
+        <article class="card">
+          <img src="images/project2.svg" alt="To-do app project preview">
+          <h3>To-Do App</h3>
+          <p>A simple task list to plan the day.</p>
+        </article>
+        <article class="card">
+          <img src="images/project3.svg" alt="Weather dashboard project preview">
+          <h3>Weather Dashboard</h3>
+          <p>Shows the forecast for any city.</p>
+        </article>
+      </div>
+    </section>
+    <section id="contact">
+      <h2>Contact Me</h2>
+      <form action="#" method="post">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" required>
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required>
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="4" required></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2026 Saravanan P. All rights reserved.</p>
+  </footer>
+</body>
+</html>
